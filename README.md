@@ -6,12 +6,13 @@
 - 구경하기: https://oneul-ondo.vercel.app
 - 통째로 받기(zip): https://github.com/IrumHahn/runday-oneul-ondo/archive/refs/heads/main.zip
 
-완성 예시 가게는 두 곳이에요. 기능은 같고 **분위기만 달라요.** 내 상품에 더 어울리는 쪽을 고르세요.
+완성 예시 가게는 세 곳이에요. 기능은 같고 **모양만 달라요.** 내 상품에 더 어울리는 쪽을 고르세요.
 
 | 예시 가게 | 분위기 | 받는 곳 |
 | --- | --- | --- |
 | **오늘온도** (이 가게) | 크림색 종이 위 먹색 글씨, 조용한 매거진 느낌. 리빙·식품·문구처럼 차분한 상품 | https://github.com/IrumHahn/runday-oneul-ondo |
 | 빗발상회 | 노란색이 또렷한 밝고 귀여운 느낌. 반려동물·키즈·잡화처럼 발랄한 상품 | https://github.com/IrumHahn/runday-my-shop |
+| 뽀근 | 카테고리·배너·상품 목록이 있는 한국형 쇼핑몰. 상품이 여러 개일 때 | https://github.com/IrumHahn/runday-ppogeun |
 
 ## 들어 있는 것
 
