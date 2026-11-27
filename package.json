@@ -1,0 +1,32 @@
+{
+  "name": "oneul-ondo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:setup": "node scripts/db-setup.mjs",
+    "ops": "node scripts/ops.mjs",
+    "import": "node scripts/import-aside.mjs"
+  },
+  "dependencies": {
+    "@next/env": "^16.4.6",
+    "@tosspayments/tosspayments-sdk": "^2.10.0",
+    "@vercel/blob": "2.4.0",
+    "ai": "^7.0.183",
+    "next": "16.4.6",
+    "pg": "^8.23.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}

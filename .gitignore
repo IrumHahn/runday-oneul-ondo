@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.vercel/
+.vercel*/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.playwright-mcp/
+
+imports/
+_내가-만들던-것/

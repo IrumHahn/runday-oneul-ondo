@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "daily-tumbler",
+    "name": "매일 들고 다니는 스테인리스 보온보냉 텀블러 470ml",
+    "description": "이중 스테인리스 구조의 470ml 텀블러. 투명 뚜껑의 마개를 밀어 한 손으로 열고 닫습니다. 색은 세이지 그린(무광) 한 가지.",
+    "price": 24900,
+    "options": [
+      { "id": "sage", "label": "세이지 그린 · 470ml", "stock": 30 }
+    ],
+    "cover": { "src": "/photos/01-main.webp", "alt": "흰 바탕 위에 서 있는 세이지 그린 무광 텀블러와 투명 뚜껑" },
+    "wearing": { "src": "/photos/02-desk.webp", "alt": "아침 햇살이 드는 나무 책상 위, 노트북 옆 텀블러에 손을 뻗는 장면" },
+    "mood": { "src": "/photos/04-ice.webp", "alt": "야외 카페 테이블 위 얼음 커피가 담긴 세이지 그린 텀블러" },
+    "highlights": ["470ml · 세이지 그린 무광", "이중 스테인리스 구조", "텀블러 1개 + 뚜껑 1개"],
+    "features": [
+      { "title": "한 손으로 여는 뚜껑", "description": "투명 뚜껑의 마개를 밀어서 한 손으로 열고 닫습니다.", "photo": { "src": "/photos/03-lid.webp", "alt": "마개를 반쯤 연 투명 뚜껑을 가까이 본 모습" } },
+      { "title": "가방 옆주머니에 쏙", "description": "일반 컵홀더와 가방 옆주머니에 들어가는 일자형입니다.", "photo": { "src": "/photos/05-bag.webp", "alt": "공원 벤치 위 백팩 옆주머니에 꽂힌 텀블러" } }
+    ]
+  }
+]
